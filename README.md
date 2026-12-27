@@ -5,7 +5,7 @@ Official TypeScript SDK for the [GoGoDuk Map API](https://gogoduk.com) — geoco
 [![npm](https://img.shields.io/npm/v/@gogoduk/sdk.svg)](https://www.npmjs.com/package/@gogoduk/sdk)
 [![license](https://img.shields.io/npm/l/@gogoduk/sdk.svg)](./LICENSE)
 
-> **Free forever.** 100 requests/day per account, no credit card. Need more? [Email us](mailto:hi@gogoduk.com) and we'll raise your limit.
+> **Free forever.** 500 Live requests/day + 200 Sandbox requests/day per account (180 req/min), no credit card required. Need higher limits? Reach us at [support@gogoduk.com](mailto:support@gogoduk.com) or [@gogoduk](https://t.me/gogoduk).
 
 ## Install
 

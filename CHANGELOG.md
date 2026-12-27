@@ -2,6 +2,12 @@
 
 All notable changes to `@gogoduk/sdk` are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.2] — 2026-12-27
+
+### Changed
+
+- Updated README with current Free tier limits (500 Live + 200 Sandbox requests/day, 180 req/min) and refreshed npm package README metadata.
+
 ## [0.3.1] — 2026-12-27
 
 ### Changed
